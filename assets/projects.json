@@ -1,0 +1,65 @@
+{
+    "projects": [
+      {
+        "id": "customer-behavior",
+        "title": {
+          "fr": "Customer Behavior – Cohortes, RFM & CLV",
+          "en": "Customer Behavior – Cohorts, RFM & CLV"
+        },
+        "category": "data_analysis",
+        "year": 2025,
+        "github": "https://github.com/AdamBeen/Customer_Behavior_Project",
+        "dashboard": "assets/dashboards/customer_behavior_dashboard.pdf",
+        "tech": ["Python", "Pandas", "SQL", "Power BI", "Excel"],
+        "description": {
+          "fr": "Exploration du comportement client (cohortes, RFM), préparation de données propre, indicateurs de fidélité (CLV simple), et tableau de bord Power BI pour suivre acquisition, rétention et valeur.",
+          "en": "Customer behavior exploration (cohorts, RFM), clean data prep, simple CLV indicators, and a Power BI dashboard to track acquisition, retention and value."
+        },
+        "snippets": [
+          "cohort = df.groupby(['cohort_month','period']).agg({'customer_id':'nunique'})",
+          "/* DAX */ Cumulative Sales = CALCULATE(SUM(FactSales[Amount]), DATESYTD('Date'[Date]))"
+        ]
+      },
+      {
+        "id": "finance-economics",
+        "title": {
+          "fr": "Finance & Macro – Marchés, Volatilité, Corrélations",
+          "en": "Finance & Macro – Markets, Volatility, Correlations"
+        },
+        "category": "data_analysis",
+        "year": 2025,
+        "github": "https://github.com/AdamBeen/finance_economics",
+        "dashboard": "assets/dashboards/finance_economics_dashboard.pdf",
+        "tech": ["Python", "Pandas", "PostgreSQL", "SQL", "Power BI"],
+        "description": {
+          "fr": "Feature engineering financier (retours, volatilité 7/30j), 10 questions SQL métier (performance, risque, macro), et dashboard Power BI avec FR/ENG, slicers par indice et période.",
+          "en": "Financial feature engineering (returns, 7/30d volatility), 10 business SQL questions (performance, risk, macro), and a bilingual Power BI dashboard with index & time slicers."
+        },
+        "snippets": [
+          "df['ret_close_pct'] = df.groupby('stock_index')['close_price'].pct_change()",
+          "SELECT stock_index, ROUND(AVG(vol_30d),4) AS avg_vol FROM market_daily_enriched GROUP BY stock_index;"
+        ]
+      },
+      {
+        "id": "hr-attrition",
+        "title": {
+          "fr": "HR Attrition – Départs, Satisfaction & Départements",
+          "en": "HR Attrition – Attrition, Satisfaction & Departments"
+        },
+        "category": "data_analysis",
+        "year": 2025,
+        "github": "https://github.com/AdamBeen/hr_data_analysis",
+        "dashboard": "assets/dashboards/hr_data_dashboard.pdf",
+        "tech": ["Excel", "Power BI", "Python"],
+        "description": {
+          "fr": "Nettoyage (Excel), indicateurs clés d’attrition (taux, effectif actif, ancienneté), analyses par genre/âge/département et visualisations Power BI (lollipop, pie, bar, heatmap).",
+          "en": "Cleaning (Excel), key attrition KPIs (rate, active headcount, tenure), breakdowns by gender/age/department and Power BI visuals (lollipop, pie, bar, heatmap)."
+        },
+        "snippets": [
+          "-- SQL (exemple) : Taux d’attrition par département",
+          "SELECT Department, 100.0*SUM(CASE WHEN Attrition='Yes' THEN 1 ELSE 0 END)/COUNT(*) AS AttritionRate FROM Employees GROUP BY Department;"
+        ]
+      }
+    ]
+  }
+  

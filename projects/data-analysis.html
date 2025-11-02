@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets – Data / Business Analysis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body data-page-category="data_analysis">
+  <header class="container header">
+    <a class="brand" href="../index.html">Adam Bendadda<span class="accent">·</span>Portfolio</a>
+    <div class="header-actions">
+      <button id="lang-toggle" class="btn ghost">FR / ENG</button>
+      <button id="theme-toggle" class="btn ghost">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title" data-i18n="pa_title">Data / Business Analysis</h1>
+    <p class="lead" data-i18n="pa_sub">Transformer les données en décisions claires</p>
+
+    <aside class="filters">
+      <div class="filter-group">
+        <label data-i18n="filter_tool">Filtrer par outil</label>
+        <select id="filter-tool">
+          <option value="all" data-i18n="all_tools">Tous</option>
+          <option value="Python">Python</option>
+          <option value="Power BI">Power BI</option>
+          <option value="SQL">SQL</option>
+          <option value="Excel">Excel</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label data-i18n="filter_year">Filtrer par année</label>
+        <select id="filter-year">
+          <option value="all" data-i18n="all_years">Toutes</option>
+        </select>
+      </div>
+    </aside>
+
+    <div id="projects-list" class="vlist"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">GitHub</a>
+        <a href="../assets/CV.pdf" download class="btn small" data-i18n="download_cv">Télécharger mon CV (PDF)</a>
+      </div>
+      <div class="made">
+        <span data-i18n="made">Créé avec ❤ par Adam Bendadda</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

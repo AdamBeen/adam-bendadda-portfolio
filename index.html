@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adam Bendadda | Data Analyst Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="./assets/icon.png" />
+</head>
+<body>
+  <header class="container header">
+    <a class="brand" href="#">Adam Bendadda<span class="accent">·</span>Portfolio</a>
+    <div class="header-actions">
+      <button id="lang-toggle" class="btn ghost">FR / ENG</button>
+      <button id="theme-toggle" class="btn ghost">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1 data-i18n="hero_title"><span class="name">Adam Bendadda</span></h1>
+        <p data-i18n="hero_subtitle">
+          Salut, je suis un Data Analyst junior — Diplomé de l'Ecole Marocaine des sciences de l'ingénierie (EMSI). Je suis passionné par l'analyse de données et la data science. 
+          Je suis capable de travailler sur des projets de data analysis, data science et data engineering. Je suis capable de travailler avec des outils comme Python, Pandas, SQL, Power BI, Excel, Tableau, etc.
+          Je suis capable de travailler en équipe et de travailler sous pression. Je suis capable de travailler en autonomie et de travailler sous pression. 
+          Je suis avide de connaissances et de compétences en data analysis, data science et data engineering.
+        </p>
+        <div class="skills">
+          <span>Python</span><span>Pandas</span><span>SQL</span><span>Power BI</span><span>Excel</span><span>Tableau</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories">
+      <h2 data-i18n="cat_title">Catégories</h2>
+      <div id="category-cards" class="category-grid">
+        <div class="card cat" data-cat="data_analysis">
+          <h3>Data / Business Analysis</h3>
+          <p data-i18n="cat_analysis">Transformer les données en décisions claires</p>
+          <p class="count" data-count>—</p>
+          <a href="./projects/data-analysis.html" class="btn small">Explorer</a>
+        </div>
+
+        <div class="card cat" data-cat="data_science">
+          <h3>Data Science</h3>
+          <p data-i18n="cat_ds">Prédire et découvrir grâce aux modèles</p>
+          <p class="count" data-count>—</p>
+          <a href="./projects/data-science.html" class="btn small">Explorer</a>
+        </div>
+
+        <div class="card cat" data-cat="data_engineering">
+          <h3>Data Engineering</h3>
+          <p data-i18n="cat_de">Construire des pipelines robustes et automatisés</p>
+          <p class="count" data-count>—</p>
+          <a href="./projects/data-engineering.html" class="btn small">Explorer</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">GitHub</a>
+        <a href="./assets/CV.pdf" class="btn small" data-i18n="download_cv">Télécharger mon CV (PDF)</a>
+      </div>
+      <div class="made">
+        <span data-i18n="made">Créé avec ❤ par Adam Bendadda</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
